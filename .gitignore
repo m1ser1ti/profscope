@@ -1,0 +1,22 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[co]
+.pytest_cache/
+
+# Local databases and secrets
+instance/
+*.db
+.env
+
+# OS and editors
+.DS_Store
+Icon?
+.vscode/
+.idea/
+*.swp
+
+# Local Claude Code settings
+.claude/
+docs/audit/

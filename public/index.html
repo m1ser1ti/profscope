@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script src="/js/theme-init.js"></script>
+  <title>ProfScope · Honest, anonymous professor reviews</title>
+  <!--META-->
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="/fonts/source-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/css/shell.css">
+  <script type="module" src="/js/common.js"></script>
+  <script type="module" src="/js/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="/" class="brand" aria-label="ProfScope home">
+        <svg class="brand-mark" viewBox="205 120 790 775" aria-hidden="true" focusable="false">
+          <g class="brand-bars"><path d="M455 315 L535 270 L535 430 L455 486 Z"/><path d="M560 250 L640 205 L640 440 L560 485 Z"/><path d="M665 185 L745 140 L745 425 L665 470 Z"/></g>
+          <g class="brand-book"><path d="M590 570 C520 500 420 455 300 435 L270 635 C385 642 500 684 590 750 Z"/><path d="M610 570 C680 500 780 455 900 435 L930 635 C815 642 700 684 610 750 Z"/><path d="M285 655 C405 657 505 700 600 770 C695 700 795 657 915 655 L945 690 C815 696 700 744 600 815 C500 744 385 696 255 690 Z"/><path d="M245 700 C380 706 500 755 600 830 C700 755 820 706 955 700 L975 735 C825 745 700 800 600 875 C500 800 375 745 225 735 Z"/></g>
+          <g class="brand-fold"><path d="M300 435 C420 455 520 500 590 570 L600 815 C500 744 385 696 255 690 L270 635 C385 642 500 684 590 750 L590 570"/><path d="M900 435 C780 455 680 500 610 570 L600 815 C700 744 815 696 945 690 L930 635 C815 642 700 684 610 750 L610 570"/><path d="M600 570 L600 815"/></g>
+        </svg>
+        <span class="brand-name">Prof<span class="brand-accent">Scope</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Main">
+        <div class="nav-menu">
+          <button type="button" class="header-link nav-menu-button" aria-expanded="false" aria-controls="schools-menu">
+            Schools
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div id="schools-menu" class="nav-panel" hidden>
+            <p class="nav-panel-title">Schools</p>
+            <ul class="nav-panel-list">
+              <li><a href="/school/SITE"><span class="nav-code">SITE</span><span>IT and Engineering</span></a></li>
+              <li><a href="/school/SB"><span class="nav-code">SB</span><span>Business</span></a></li>
+              <li><a href="/school/SPIA"><span class="nav-code">SPIA</span><span>Public and International Affairs</span></a></li>
+              <li><a href="/school/LAW"><span class="nav-code">LAW</span><span>Law</span></a></li>
+              <li><a href="/school/SAFS"><span class="nav-code">SAFS</span><span>Agricultural and Food Sciences</span></a></li>
+              <li><a href="/school/SDA"><span class="nav-code">SDA</span><span>Design and Architecture</span></a></li>
+              <li><a href="/school/SE"><span class="nav-code">SE</span><span>Education</span></a></li>
+              <li><a href="/school/EAPP"><span class="nav-code">EAPP</span><span>Academic English</span></a></li>
+              <li><a href="/school/FP"><span class="nav-code">FP</span><span>Foundation Program</span></a></li>
+            </ul>
+          </div>
+        </div>
+        <a class="header-link" href="/#how-title">How it works</a>
+        <a class="header-link" href="/rules.html">Review rules</a>
+      </nav>
+      
+      <div class="header-actions">
+        <button type="button" class="theme-switch" role="switch" aria-checked="false" aria-label="Dark theme" title="Switch light / dark theme">
+          <span class="theme-switch-track"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span class="theme-switch-knob"></span></span>
+        </button>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="menu-line menu-line-1" d="M4 7h16"/><path class="menu-line menu-line-2" d="M4 12h16"/><path class="menu-line menu-line-3" d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Menu" hidden>
+    <div class="container">
+      <a class="btn btn-primary btn-block mobile-cta-link" href="/#hero-search" data-focus-search>Rate a professor</a>
+      <p class="mobile-nav-title">Schools</p>
+      <ul class="mobile-schools">
+          <li><a href="/school/SITE"><span class="mobile-code">SITE</span>IT and Engineering</a></li>
+          <li><a href="/school/SB"><span class="mobile-code">SB</span>Business</a></li>
+          <li><a href="/school/SPIA"><span class="mobile-code">SPIA</span>Public and International Affairs</a></li>
+          <li><a href="/school/LAW"><span class="mobile-code">LAW</span>Law</a></li>
+          <li><a href="/school/SAFS"><span class="mobile-code">SAFS</span>Agricultural and Food Sciences</a></li>
+          <li><a href="/school/SDA"><span class="mobile-code">SDA</span>Design and Architecture</a></li>
+          <li><a href="/school/SE"><span class="mobile-code">SE</span>Education</a></li>
+          <li><a href="/school/EAPP"><span class="mobile-code">EAPP</span>Academic English</a></li>
+          <li><a href="/school/FP"><span class="mobile-code">FP</span>Foundation Program</a></li>
+      </ul>
+      <div class="mobile-links">
+        <a href="/">Home</a>
+        <a href="/#how-title">How it works</a>
+        <a href="/rules.html">Review rules</a>
+        <a href="/terms.html">Terms of use</a>
+        <a href="/privacy.html">Privacy</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="aurora aurora-1"></span>
+        <span class="aurora aurora-2"></span>
+        <span class="aurora aurora-3"></span>
+        <span class="aurora aurora-4"></span>
+      </div>
+      <div class="container">
+        <span class="eyebrow"><span class="eyebrow-dot">Free</span>Independent student reviews</span>
+        <h1 id="hero-title">Choose your professors with&nbsp;<em>confidence</em></h1>
+        <p class="hero-lead">Honest, anonymous ratings from fellow students.<span class="hero-lead-more"> Look up a professor before you register for courses.</span></p>
+
+        <div class="search search--hero" role="search">
+          <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label for="hero-search" class="visually-hidden">Search professors</label>
+          <input id="hero-search" class="search-input" type="search" placeholder="Search professors or subjects…"
+            autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hero-search-results">
+          <button type="button" class="search-submit">Search</button>
+          <ul id="hero-search-results" class="search-results" role="listbox" aria-label="Professors" hidden></ul>
+          <p class="search-live visually-hidden" aria-live="polite"></p>
+        </div>
+
+        <ul class="hero-chips" aria-label="Browse a school">
+          <li>Browse:</li>
+          <li><a class="chip" href="/school/SITE">SITE</a></li>
+          <li><a class="chip" href="/school/SB">SB</a></li>
+          <li><a class="chip" href="/school/SPIA">SPIA</a></li>
+          <li><a class="chip" href="/school/LAW">LAW</a></li>
+          <li><a class="chip" href="/school/SAFS">SAFS</a></li>
+          <li><a class="chip" href="/school/SDA">SDA</a></li>
+          <li><a class="chip" href="/school/SE">SE</a></li>
+          <li><a class="chip" href="/school/EAPP">EAPP</a></li>
+          <li><a class="chip" href="/school/FP">FP</a></li>
+        </ul>
+
+        <ul class="hero-stats">
+          <li><strong data-stat="professors">—</strong> professors</li>
+          <li><strong data-stat="schools">9</strong> schools</li>
+          <li><strong data-stat="reviews">100%</strong> <span data-stat-label="reviews">anonymous</span></li>
+        </ul>
+
+        <figure class="hero-visual">
+          <div class="hv-art" aria-hidden="true">
+            <div class="hv-stage">
+              <div class="hv-card hv-card--spread">
+                <div class="hv-row"><span class="hv-label">Rating spread</span><span class="hv-scale">1–10</span></div>
+                <div class="hv-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="hv-card hv-card--review">
+                <div class="hv-row">
+                  <span class="rating-badge r-high">9<small>/10</small></span>
+                  <span class="stars" style="--pct:90%"></span>
+                </div>
+                <span class="hv-line"></span>
+                <span class="hv-line"></span>
+                <span class="hv-line hv-line--short"></span>
+                <div class="hv-tags"><span>Clear lectures</span><span>Fair exams</span></div>
+              </div>
+              <div class="hv-pill hv-pill--anon">
+                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                Anonymous
+              </div>
+              <div class="hv-pill hv-pill--again"><strong>92%</strong> would take again</div>
+            </div>
+          </div>
+          <figcaption>
+            <strong>Made by students, for students.</strong>
+            <span>No account, no names. Offensive reviews are blocked, and reported ones go to a moderator. The card above is an example, not real data.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--tint" aria-labelledby="schools-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Schools</span>
+            <h2 id="schools-title">Browse by school</h2>
+            <p>Pick a school to see its faculty, sorted by student ratings.</p>
+          </div>
+        </div>
+        <ul id="schools-grid" class="school-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="top-rated" aria-labelledby="top-title" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Students recommend</span>
+            <h2 id="top-title">Top rated professors</h2>
+            <p>Highest average ratings from student reviews.</p>
+          </div>
+        </div>
+        <ul id="top-grid" class="prof-grid prof-grid--rail"></ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="recent" aria-labelledby="recent-title" hidden>
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">Latest</span>
+            <h2 id="recent-title">Recent reviews</h2>
+            <p>What students are saying right now.</p>
+          </div>
+        </div>
+        <ul id="recent-list" class="recent-grid"></ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <div>
+            <span class="section-kicker">How it works</span>
+            <h2 id="how-title">Three steps, fully anonymous</h2>
+            <p>No sign-up, no names attached — just honest feedback for the next student.</p>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            </span>
+            <h3>Find your professor</h3>
+            <p>Search by name or subject, or browse the faculty of any of the nine schools and programs.</p>
+          </li>
+          <li class="step">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg>
+            </span>
+            <h3>Rate from 1 to 10</h3>
+            <p>Share how the lectures, workload and grading really were — honestly and respectfully.</p>
+          </li>
+          <li class="step">
+            <span class="step-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3>Stay anonymous</h3>
+            <p>No account and no name attached. Your review helps the next student choose wisely.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 id="cta-title">Took a course this semester?</h2>
+            <p>Leave a review in under a minute and help fellow students.</p>
+          </div>
+          <a class="btn btn-primary" href="#hero-search" id="cta-search" data-focus-search>Find a professor to rate</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="brand" aria-label="ProfScope home">
+            <svg class="brand-mark" viewBox="205 120 790 775" aria-hidden="true" focusable="false">
+              <g class="brand-bars"><path d="M455 315 L535 270 L535 430 L455 486 Z"/><path d="M560 250 L640 205 L640 440 L560 485 Z"/><path d="M665 185 L745 140 L745 425 L665 470 Z"/></g>
+              <g class="brand-book"><path d="M590 570 C520 500 420 455 300 435 L270 635 C385 642 500 684 590 750 Z"/><path d="M610 570 C680 500 780 455 900 435 L930 635 C815 642 700 684 610 750 Z"/><path d="M285 655 C405 657 505 700 600 770 C695 700 795 657 915 655 L945 690 C815 696 700 744 600 815 C500 744 385 696 255 690 Z"/><path d="M245 700 C380 706 500 755 600 830 C700 755 820 706 955 700 L975 735 C825 745 700 800 600 875 C500 800 375 745 225 735 Z"/></g>
+              <g class="brand-fold"><path d="M300 435 C420 455 520 500 590 570 L600 815 C500 744 385 696 255 690 L270 635 C385 642 500 684 590 750 L590 570"/><path d="M900 435 C780 455 680 500 610 570 L600 815 C700 744 815 696 945 690 L930 635 C815 642 700 684 610 750 L610 570"/><path d="M600 570 L600 815"/></g>
+            </svg>
+            <span class="brand-name">Prof<span class="brand-accent">Scope</span></span>
+          </a>
+          <p>Anonymous professor reviews written by students, for students.</p>
+        </div>
+        <nav aria-labelledby="footer-schools">
+          <h2 id="footer-schools">Schools</h2>
+          <ul class="footer-links">
+            <li><a href="/school/SITE">IT and Engineering</a></li>
+            <li><a href="/school/SB">Business</a></li>
+            <li><a href="/school/SPIA">Public and International Affairs</a></li>
+            <li><a href="/school/LAW">Law</a></li>
+            <li><a href="/school/SAFS">Agricultural and Food Sciences</a></li>
+            <li><a href="/school/SDA">Design and Architecture</a></li>
+            <li><a href="/school/SE">Education</a></li>
+            <li><a href="/school/EAPP">Academic English</a></li>
+            <li><a href="/school/FP">Foundation Program</a></li>
+          </ul>
+        </nav>
+        <nav aria-labelledby="footer-resources">
+          <h2 id="footer-resources">Resources</h2>
+          <ul class="footer-links">
+            <li><a href="/rules.html">Review rules</a></li>
+            <li><a href="/terms.html">Terms of use</a></li>
+            <li><a href="/privacy.html">Privacy</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year></span> ProfScope · An unofficial student project, not affiliated with any university.</p>
+        <p>Reviews reflect students’ personal opinions. Contact: <a href="mailto:profscope.contact@gmail.com">profscope.contact@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
